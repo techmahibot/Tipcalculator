@@ -1,0 +1,84 @@
+/* Attractive & clean CSS for Tip Calculator */
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: linear-gradient(135deg, #e0f2fe, #f8fbff);
+    padding: 25px 30px;
+    border-radius: 12px;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 8px;
+    color: #1e3a8a;
+}
+
+p {
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    text-align: left;
+    color: #1e293b;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #c7d2fe;
+    outline: none;
+}
+
+input:focus {
+    border-color: #3b82f6;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+label[for="total"] {
+    display: block;
+    margin-top: 20px;
+    font-weight: 600;
+    color: #1e293b;
+    text-align: left;
+}
+
+#total {
+    display: block;
+    margin-top: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #1e40af;
+    text-align: left;
+}
